@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>grape — стеклянные световые скульптуры</title>
+  <meta name="description" content="grape — светильники из выдувного стекла в форме виноградных гроздей: подвесные, настольные, торшеры и бра.">
+  <meta name="theme-color" content="#EEEDE9">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="grape — стеклянные световые скульптуры">
+  <meta property="og:description" content="Светильники из выдувного стекла в форме виноградных гроздей: подвесные, настольные, торшеры и бра.">
+  <link rel="canonical" href="https://dane-it.github.io/grape/">
+  <meta property="og:url" content="https://dane-it.github.io/grape/">
+  <meta property="og:image" content="https://dane-it.github.io/grape/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Первый экран сайта grape: слово GRAPE, в котором вместо буквы A висит люстра-гроздь из винного стекла">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="./img/hero/lamp.webp" imagesrcset="img/hero/lamp-800.webp 451w, img/hero/lamp.webp 902w" imagesizes="(min-width: 720px) 45vh, 40vw">
+  <script>
+    // Состояния «до появления» включаются до первой отрисовки, чтобы интро не мигало.
+    // Если модуль анимаций не запустился к load (data-motion не появился), показываем всё как есть.
+    document.documentElement.classList.add('js-motion');
+    addEventListener('load', () => document.documentElement.hasAttribute('data-motion') || document.documentElement.classList.remove('js-motion'));
+  </script>
+  <script type="module" crossorigin src="./assets/index-Cq8qd7Ww.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B5M_qw7e.css">
+</head>
+<body>
+  <svg class="icons" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-down-right" viewBox="0 0 24 24"><path d="M6 6l12 12m0-9v9H9"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M9 12h12M6 17h15"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#catalog">К каталогу</a>
+
+  <header class="site-header" data-header>
+    <a class="logo" href="#top" aria-label="GRAPE, наверх">GRAPE</a>
+    <!-- Одно дерево ссылок на всех ширинах: на узких экранах панель становится popover (атрибут ставит header.js) -->
+    <nav class="site-nav" aria-label="Разделы">
+      <button class="menu-button" type="button" popovertarget="site-menu" aria-controls="site-menu" data-menu-open aria-label="Меню">
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+      <div class="site-nav__panel" id="site-menu" popover="auto">
+        <button class="icon-button site-nav__close" type="button" popovertarget="site-menu" popovertargetaction="hide" data-menu-close aria-label="Закрыть меню">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+        <ul>
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#catalog">Каталог</a></li>
+        </ul>
+        <ul>
+          <li><a href="#projects">Проекты</a></li>
+          <li><a href="#contact">Контакты</a></li>
+        </ul>
+      </div>
+    </nav>
+    <button class="cart-button" type="button" data-cart-open>
+      Корзина <span class="cart-button__count" data-cart-count>0</span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="stage stage--hero">
+        <h1 class="stage__word" id="hero-title">
+          <span class="visually-hidden">GRAPE — световые скульптуры из выдувного стекла</span>
+          <span class="stage__letters" aria-hidden="true"><span>G</span><span>R</span><span>A</span><span>P</span><span>E</span></span>
+        </h1>
+        <div class="lamp" data-lamp>
+          <img src="./img/hero/lamp.webp" srcset="img/hero/lamp-800.webp 451w, img/hero/lamp.webp 902w" sizes="(min-width: 720px) 45vh, 40vw" width="902" height="1600" alt="Люстра grape: гроздь сливовых рифлёных шаров на чёрном стержне" fetchpriority="high">
+        </div>
+        <ul class="callouts" aria-label="Разделы каталога">
+          <li><button class="callout callout--tl" type="button" data-callout="floor"><span>Торшеры</span><svg class="callout__line" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1h64"/></svg></button></li>
+          <li><button class="callout callout--bl" type="button" data-callout="table"><span>Настольные</span><svg class="callout__line" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1h64"/></svg></button></li>
+          <li><button class="callout callout--tr" type="button" data-callout="pendant"><svg class="callout__line" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true"><path d="M64 1H0"/></svg><span>Подвесные</span></button></li>
+          <li><button class="callout callout--br" type="button" data-callout="details"><svg class="callout__line" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true"><path d="M64 1H0"/></svg><span>Детали</span></button></li>
+        </ul>
+      </div>
+
+      <p class="hero__lead prose">Мы выдуваем стекло вручную и собираем из сфер грозди света. Днём лампа стоит в комнате как скульптура, вечером заливает её мягким винным светом.</p>
+
+      <div class="mini-carousel" data-hero-carousel role="group" aria-roledescription="карусель" aria-label="Модели">
+        <div class="mini-carousel__row">
+          <button class="icon-button" type="button" data-prev aria-label="Предыдущая модель"><svg class="icon"><use href="#i-arrow-left"/></svg></button>
+          <button class="mini-carousel__item" type="button" data-quick="merlot" aria-label="Открыть Merlot">
+            <img src="./img/products/merlot-480.webp" width="480" height="600" alt="Подвесная люстра Merlot: гроздь бордовых рифлёных шаров на чёрном стержне">
+          </button>
+          <button class="icon-button" type="button" data-next aria-label="Следующая модель"><svg class="icon"><use href="#i-arrow-right"/></svg></button>
+        </div>
+        <p class="mini-carousel__caption" aria-live="polite"><span data-carousel-name>Merlot</span> <span data-carousel-price>от 86&nbsp;000&nbsp;₽</span> <span class="visually-hidden" data-carousel-pos>1 из 10</span></p>
+        <a class="link-arrow" href="#catalog">Весь каталог <svg class="icon"><use href="#i-arrow-down-right"/></svg></a>
+      </div>
+    </section>
+
+    <div class="frame frame--main">
+      <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+        <div class="catalog__head">
+          <h2 class="catalog__title" id="catalog-title">Каталог</h2>
+          <div class="filter-bar" data-filter-bar role="group" aria-label="Категории">
+            <button class="chip" type="button" data-filter="all" aria-pressed="true">Все</button>
+            <button class="chip" type="button" data-filter="pendant" aria-pressed="false">Подвесные</button>
+            <button class="chip" type="button" data-filter="table" aria-pressed="false">Настольные</button>
+            <button class="chip" type="button" data-filter="floor" aria-pressed="false">Торшеры</button>
+            <button class="chip" type="button" data-filter="wall" aria-pressed="false">Бра</button>
+          </div>
+        </div>
+        <div class="grid" data-grid></div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <h2 class="title about__title" id="about-title" style="--ratio: 4.12" data-reveal="title">О нас</h2>
+        <p class="about__est">est. 2024</p>
+        <p class="about__text about__text--intro prose" data-reveal="text">Мы делаем лампы, на которые хочется смотреть, даже когда свет выключен.</p>
+        <p class="about__text about__text--main prose" data-reveal="text">Стекло выдуваем сами, каркас гнём и красим в той же мастерской. Поэтому гроздь можно собрать под ваш потолок: подобрать длину подвеса, число сфер и оттенок стекла.</p>
+        <figure class="about__photo about__photo--small" data-reveal>
+          <img src="./img/about/about-1.webp" width="800" height="1200" loading="lazy" alt="Руки стеклодува держат трубку с раскалённой красной заготовкой">
+        </figure>
+        <figure class="about__photo about__photo--large" data-reveal>
+          <img src="./img/about/about-2.webp" width="1440" height="960" loading="lazy" alt="Большая сливовая люстра grape в двусветном лофте с бетонными стенами">
+        </figure>
+        <p class="about__phrase about__phrase--left">Собрано<br>вручную<br>с 2024 года</p>
+        <p class="about__phrase about__phrase--mid">Свет, который<br>хочется<br>разглядывать</p>
+      </section>
+
+      <section class="details" id="details" aria-labelledby="details-title">
+        <h2 class="title details__title" id="details-title" style="--ratio: 5.73" data-reveal="title">Детали</h2>
+        <p class="details__text prose" data-reveal="text">Каждую сферу формуют вручную. В стекле остаются мелкие пузырьки и следы рифления, поэтому двух одинаковых шаров не бывает.</p>
+        <figure class="details__photo details__photo--a" data-reveal>
+          <img src="./img/details/detail-1.webp" width="960" height="1200" loading="lazy" alt="Крупный план рифлёных шаров малинового и сливового стекла">
+          <figcaption><span>Материал:</span> <span>выдувное стекло</span></figcaption>
+        </figure>
+        <figure class="details__photo details__photo--b" data-reveal>
+          <img src="./img/details/detail-2.webp" width="960" height="1200" loading="lazy" alt="Узел чёрного металлического каркаса, к которому крепятся стеклянные шары">
+          <figcaption><span>Размеры:</span> <span>на заказ</span></figcaption>
+        </figure>
+        <p class="details__word" data-drift aria-hidden="true">GRAPE</p>
+      </section>
+
+      <section class="collections" id="collections" aria-labelledby="collections-title">
+        <h2 class="title" id="collections-title" style="--ratio: 8.61" data-reveal="title">Коллекции</h2>
+        <div class="collections__list" data-collections>
+          <details name="collections" open data-reveal="row">
+            <summary><span class="collections__num">01</span><span class="collections__name">Grape — световые скульптуры</span></summary>
+            <div class="collections__body">
+              <p class="prose">Подвесные люстры, настольные лампы и торшеры из винного и розового стекла. От лампы у кровати до люстры в двусветную гостиную.</p>
+              <div class="collections__photos">
+                <img src="./img/products/riesling.webp" width="960" height="1200" loading="lazy" alt="Подвесная люстра Riesling: облако бледно-розовых шаров">
+                <img src="./img/products/cabernet-480.webp" width="480" height="600" loading="lazy" alt="Настольная лампа Cabernet на каменном постаменте">
+                <img src="./img/products/chardonnay-480.webp" width="480" height="600" loading="lazy" alt="Настольная лампа Chardonnay с дымчатыми шарами на мраморе">
+              </div>
+            </div>
+          </details>
+          <details name="collections" data-reveal="row">
+            <summary><span class="collections__num">02</span><span class="collections__name">Монолит и дерево</span></summary>
+            <div class="collections__body">
+              <p class="prose">Стекло на тяжёлых основаниях из гранита, травертина и тёмного дуба. Такие лампы стоят на полу и на столе как предметы мебели.</p>
+              <div class="collections__photos">
+                <img src="./img/collections/monolith-1.webp" width="720" height="900" loading="lazy" alt="Лампа на гранитном блоке с гроздью винного стекла">
+                <img src="./img/collections/monolith-2.webp" width="720" height="900" loading="lazy" alt="Торшер-колонна из тёмного дуба с гроздью стеклянных шаров">
+                <img src="./img/collections/monolith-3.webp" width="720" height="900" loading="lazy" alt="Ветка с дымчатыми и сливовыми шарами на плите травертина">
+              </div>
+            </div>
+          </details>
+          <details name="collections" data-reveal="row">
+            <summary><span class="collections__num">03</span><span class="collections__name">Тихая керамика</span></summary>
+            <div class="collections__body">
+              <p class="prose">Гроздья на керамике ручной лепки, матовой белой и угольной. Для спокойных комнат, где важна фактура.</p>
+              <div class="collections__photos">
+                <img src="./img/collections/ceramics-1.webp" width="720" height="900" loading="lazy" alt="Розовые шары на белом керамическом основании-вазе">
+                <img src="./img/collections/ceramics-2.webp" width="720" height="900" loading="lazy" alt="Сливовые шары на основании из угольной керамики">
+                <img src="./img/collections/ceramics-3.webp" width="720" height="900" loading="lazy" alt="Подвес из белой керамики с розовыми и сливовыми шарами">
+              </div>
+            </div>
+          </details>
+          <details name="collections" data-reveal="row">
+            <summary><span class="collections__num">04</span><span class="collections__name">Архитектурные бра</span></summary>
+            <div class="collections__body">
+              <p class="prose">Настенные модели на чёрных штангах и дисках. Дают точку света в коридоре или пару светильников у кровати.</p>
+              <div class="collections__photos">
+                <img src="./img/collections/sconces-1.webp" width="720" height="900" loading="lazy" alt="Бра: чёрная вертикальная штанга с тремя сливовыми шарами на бетонной стене">
+                <img src="./img/collections/sconces-2.webp" width="720" height="900" loading="lazy" alt="Бра на изогнутом кронштейне с дымчатыми шарами на штукатурке">
+                <img src="./img/collections/sconces-3.webp" width="720" height="900" loading="lazy" alt="Бра: чёрный диск с каскадом бордовых шаров">
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="interiors" id="projects" aria-labelledby="projects-title">
+        <h2 class="title interiors__title" id="projects-title" style="--ratio: 12.55" data-reveal="title"><span>Интерьер</span> <span>в пространстве</span></h2>
+        <div class="interiors__grid">
+          <figure class="interiors__item interiors__item--1" data-reveal><img src="./img/interiors/interior-1.webp" width="960" height="1200" loading="lazy" alt="Гостиная с бордовым диваном и торшером grape у окна"></figure>
+          <figure class="interiors__item interiors__item--2" data-reveal><img src="./img/interiors/interior-2.webp" width="960" height="1200" loading="lazy" alt="Светлая галерея: настольная лампа grape на чёрном постаменте"></figure>
+          <figure class="interiors__item interiors__item--4" data-reveal><img src="./img/interiors/interior-4.webp" width="1440" height="960" loading="lazy" alt="Лофт с большими окнами и винной люстрой над диваном"></figure>
+          <p class="interiors__caption">Гроздья<br>в жилых<br>комнатах</p>
+          <figure class="interiors__item interiors__item--3" data-reveal><img src="./img/interiors/interior-3.webp" width="960" height="1200" loading="lazy" alt="Бетонный угол: лампа grape на травертиновом столике рядом с чёрным креслом"></figure>
+          <figure class="interiors__item interiors__item--5" data-reveal><img src="./img/interiors/interior-5.webp" width="1440" height="960" loading="lazy" alt="Столовая с длинной горизонтальной люстрой над деревянным столом"></figure>
+          <figure class="interiors__item interiors__item--6" data-reveal><img src="./img/interiors/interior-6.webp" width="1440" height="960" loading="lazy" alt="Лаунж с арочным окном, ветвистой люстрой и оливковым деревом"></figure>
+          <button class="button interiors__more" type="button" data-gallery-open>Все проекты</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer frame frame--end">
+        <div class="stage stage--footer">
+          <p class="stage__word" aria-hidden="true" data-drift><span class="stage__letters">GRAPE</span></p>
+          <div class="lamp" data-lamp>
+            <img src="./img/hero/lamp-800.webp" srcset="img/hero/lamp-800.webp 451w, img/hero/lamp.webp 902w" sizes="(min-width: 720px) 160px, 30vw" width="451" height="800" loading="lazy" alt="">
+          </div>
+        </div>
+
+        <section class="project" id="contact" aria-labelledby="contact-title">
+          <h2 class="project__title" id="contact-title">Обсудить проект</h2>
+          <p class="project__text prose">Расскажите о комнате и высоте потолка. Предложим гроздь под неё: размер, цвет стекла и способ крепления.</p>
+          <form class="form project__form" data-form="project" novalidate>
+            <p class="form__demo">Демонстрация. Заявка не отправляется, данные никуда не уходят.</p>
+            <div class="field">
+              <label for="project-name">Имя</label>
+              <input id="project-name" name="name" type="text" autocomplete="name" required>
+              <p class="field__error" id="project-name-error" data-error-for="name"></p>
+            </div>
+            <div class="field">
+              <label for="project-contact">Телефон или почта</label>
+              <input id="project-contact" name="contact" type="text" autocomplete="email" required>
+              <p class="field__error" id="project-contact-error" data-error-for="contact"></p>
+            </div>
+            <div class="field field--wide">
+              <label for="project-message">Сообщение</label>
+              <textarea id="project-message" name="message" rows="3" required></textarea>
+              <p class="field__error" id="project-message-error" data-error-for="message"></p>
+            </div>
+            <button class="button button--light" type="submit">Отправить</button>
+            <p class="form__status" data-form-status role="status"></p>
+          </form>
+        </section>
+
+        <div class="footer-cols">
+          <div class="footer-cols__brand">
+            <p class="footer-cols__logo">GRAPE</p>
+            <p class="prose">Световые скульптуры из выдувного стекла. Делаем на заказ и привозим собранными.</p>
+          </div>
+          <div>
+            <h2 class="footer-cols__title">Покупателям</h2>
+            <ul class="footer-cols__list">
+              <li><button type="button" data-info-open="delivery">Доставка</button></li>
+              <li><button type="button" data-info-open="payment">Оплата</button></li>
+              <li><button type="button" data-info-open="returns">Возврат</button></li>
+              <li><button type="button" data-info-open="warranty">Гарантия</button></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-cols__title">Разделы</h2>
+            <ul class="footer-cols__list">
+              <li><a href="#catalog">Каталог</a></li>
+              <li><a href="#about">О нас</a></li>
+              <li><a href="#collections">Коллекции</a></li>
+              <li><a href="#projects">Проекты</a></li>
+            </ul>
+          </div>
+          <div class="subscribe">
+            <h2 class="subscribe__title">Новые коллекции на почту</h2>
+            <form class="subscribe__form" data-form="subscribe" novalidate>
+              <label class="visually-hidden" for="subscribe-email">Почта</label>
+              <input id="subscribe-email" name="email" type="email" autocomplete="email" placeholder="Ваша почта" required>
+              <button class="subscribe__submit" type="submit" aria-label="Подписаться"><svg class="icon"><use href="#i-arrow-right"/></svg></button>
+              <p class="field__error" id="subscribe-email-error" data-error-for="email"></p>
+              <p class="form__status" data-form-status role="status"></p>
+            </form>
+            <p class="subscribe__demo">Демо: письма не отправляются, адрес нигде не сохраняется.</p>
+          </div>
+        </div>
+
+        <p class="site-footer__bottom">GRAPE © 2026</p>
+  </footer>
+  <!-- Быстрый просмотр: заполняется из каталога при открытии -->
+  <dialog class="quickview" data-quickview closedby="any" aria-labelledby="qv-title">
+    <button class="icon-button quickview__close" type="button" data-dialog-close aria-label="Закрыть">
+      <svg class="icon"><use href="#i-close"/></svg>
+    </button>
+    <div class="quickview__media">
+      <img data-qv-img alt="" width="960" height="1200" sizes="(min-width: 760px) 480px, 100vw">
+    </div>
+    <form class="quickview__body" data-qv-form>
+      <h1 class="quickview__title" id="qv-title" data-qv-name tabindex="-1" autofocus></h1>
+      <p class="quickview__price" data-qv-price></p>
+      <p class="quickview__text" data-qv-description></p>
+      <dl class="specs">
+        <div><dt>Тип</dt><dd data-qv-category></dd></div>
+        <div><dt>Стекло</dt><dd data-qv-glass></dd></div>
+        <div><dt>Материал</dt><dd data-qv-material></dd></div>
+      </dl>
+      <fieldset class="choices" data-qv-sizes>
+        <legend data-qv-size-legend>Размер</legend>
+      </fieldset>
+      <div class="quickview__buy">
+        <div class="stepper" role="group" aria-label="Количество">
+          <button class="icon-button" type="button" data-qv-step="-1" aria-label="Меньше"><svg class="icon"><use href="#i-minus"/></svg></button>
+          <output class="stepper__value" data-qv-qty aria-live="polite">1</output>
+          <button class="icon-button" type="button" data-qv-step="1" aria-label="Больше"><svg class="icon"><use href="#i-plus"/></svg></button>
+        </div>
+        <button class="button button--solid" type="submit">В корзину</button>
+      </div>
+    </form>
+    <p class="visually-hidden" data-announcer aria-live="polite"></p>
+  </dialog>
+
+  <!-- Корзина: панель справа, внутри два шага — список и демо-оформление -->
+  <dialog class="cart" data-cart closedby="any" aria-labelledby="cart-title">
+    <div class="cart__head">
+      <h1 class="cart__title" id="cart-title" tabindex="-1" autofocus>Корзина</h1>
+      <button class="icon-button" type="button" data-dialog-close aria-label="Закрыть корзину">
+        <svg class="icon"><use href="#i-close"/></svg>
+      </button>
+    </div>
+
+    <div class="cart__view" data-cart-view="list">
+      <ul class="cart__lines" data-cart-lines></ul>
+      <div class="cart__empty" data-cart-empty hidden>
+        <p class="prose">В корзине пока пусто.</p>
+        <button class="button" type="button" data-cart-to-catalog>В каталог</button>
+      </div>
+      <div class="cart__foot" data-cart-foot>
+        <p class="cart__total">Итого <span data-cart-total></span></p>
+        <button class="button button--solid" type="button" data-checkout-open>Оформить заказ</button>
+      </div>
+    </div>
+
+    <form class="cart__view checkout form" data-cart-view="checkout" data-form="checkout" novalidate hidden>
+      <button class="link-arrow checkout__back" type="button" data-checkout-back>
+        <svg class="icon"><use href="#i-arrow-left"/></svg> Назад к корзине
+      </button>
+      <h2 class="checkout__title" id="checkout-title" tabindex="-1">Оформление</h2>
+      <p class="form__demo">Демонстрация. Заказ не оформляется, данные никуда не отправляются.</p>
+      <div class="field">
+        <label for="checkout-name">Имя</label>
+        <input id="checkout-name" name="name" type="text" autocomplete="name" required>
+        <p class="field__error" id="checkout-name-error" data-error-for="name"></p>
+      </div>
+      <div class="field">
+        <label for="checkout-contact">Телефон или почта</label>
+        <input id="checkout-contact" name="contact" type="text" autocomplete="email" required>
+        <p class="field__error" id="checkout-contact-error" data-error-for="contact"></p>
+      </div>
+      <fieldset class="choices">
+        <legend>Получение</legend>
+        <label class="chip"><input class="visually-hidden" type="radio" name="delivery" value="courier" required>Доставка</label>
+        <label class="chip"><input class="visually-hidden" type="radio" name="delivery" value="pickup">Самовывоз из шоурума</label>
+        <p class="field__error" id="checkout-delivery-error" data-error-for="delivery"></p>
+      </fieldset>
+      <p class="cart__total">Итого <span data-cart-total></span></p>
+      <button class="button button--solid" type="submit">Подтвердить заказ</button>
+      <p class="form__status" data-form-status role="status"></p>
+    </form>
+    <p class="visually-hidden" data-announcer aria-live="polite"></p>
+  </dialog>
+
+  <!-- Галерея проектов: те же 6 интерьеров, листаются с перекрёстным переходом -->
+  <dialog class="gallery" data-gallery closedby="any" aria-labelledby="gallery-title">
+    <div class="gallery__head">
+      <h1 class="gallery__title" id="gallery-title" tabindex="-1" autofocus>Проекты</h1>
+      <p class="gallery__counter" data-gallery-counter aria-hidden="true">1 / 6</p>
+      <button class="icon-button" type="button" data-dialog-close aria-label="Закрыть галерею"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="gallery__stage" data-gallery-stage>
+      <figure class="gallery__slide is-active" data-gallery-slide>
+        <img src="./img/interiors/interior-1.webp" width="960" height="1200" loading="lazy" alt="Гостиная с бордовым диваном и торшером grape у окна">
+        <figcaption>Гостиная. Торшер у окна рядом с бордовым диваном</figcaption>
+      </figure>
+      <figure class="gallery__slide" data-gallery-slide inert>
+        <img src="./img/interiors/interior-2.webp" width="960" height="1200" loading="lazy" alt="Светлая галерея: настольная лампа grape на чёрном постаменте">
+        <figcaption>Галерея. Настольная лампа на чёрном постаменте</figcaption>
+      </figure>
+      <figure class="gallery__slide" data-gallery-slide inert>
+        <img src="./img/interiors/interior-3.webp" width="960" height="1200" loading="lazy" alt="Бетонный угол: лампа grape на травертиновом столике рядом с чёрным креслом">
+        <figcaption>Кабинет. Лампа на травертиновом столике у кресла</figcaption>
+      </figure>
+      <figure class="gallery__slide" data-gallery-slide inert>
+        <img src="./img/interiors/interior-4.webp" width="1440" height="960" loading="lazy" alt="Лофт с большими окнами и винной люстрой над диваном">
+        <figcaption>Лофт. Винная гроздь над диваном у панорамных окон</figcaption>
+      </figure>
+      <figure class="gallery__slide" data-gallery-slide inert>
+        <img src="./img/interiors/interior-5.webp" width="1440" height="960" loading="lazy" alt="Столовая с длинной горизонтальной люстрой над деревянным столом">
+        <figcaption>Столовая. Длинная гроздь над деревянным столом</figcaption>
+      </figure>
+      <figure class="gallery__slide" data-gallery-slide inert>
+        <img src="./img/interiors/interior-6.webp" width="1440" height="960" loading="lazy" alt="Лаунж с арочным окном, ветвистой люстрой и оливковым деревом">
+        <figcaption>Лаунж. Ветвистая люстра под арочным окном</figcaption>
+      </figure>
+    </div>
+    <div class="gallery__nav">
+      <button class="icon-button" type="button" data-gallery-prev aria-label="Предыдущий проект"><svg class="icon"><use href="#i-arrow-left"/></svg></button>
+      <button class="icon-button" type="button" data-gallery-next aria-label="Следующий проект"><svg class="icon"><use href="#i-arrow-right"/></svg></button>
+    </div>
+    <p class="visually-hidden" data-gallery-status aria-live="polite"></p>
+  </dialog>
+
+  <!-- Условия для покупателей: одно окно, вкладки открываются из ссылок подвала -->
+  <dialog class="info" data-info closedby="any" aria-labelledby="info-title">
+    <div class="info__head">
+      <h1 class="info__title" id="info-title">Покупателям</h1>
+      <button class="icon-button" type="button" data-dialog-close aria-label="Закрыть"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="info__tabs" role="tablist" aria-label="Условия">
+      <button class="info__tab" type="button" role="tab" id="info-tab-delivery" data-tab="delivery" aria-selected="true">Доставка</button>
+      <button class="info__tab" type="button" role="tab" id="info-tab-payment" data-tab="payment" aria-selected="false" tabindex="-1">Оплата</button>
+      <button class="info__tab" type="button" role="tab" id="info-tab-returns" data-tab="returns" aria-selected="false" tabindex="-1">Возврат</button>
+      <button class="info__tab" type="button" role="tab" id="info-tab-warranty" data-tab="warranty" aria-selected="false" tabindex="-1">Гарантия</button>
+    </div>
+    <div role="tabpanel" aria-labelledby="info-tab-delivery" data-panel="delivery" tabindex="0">
+      <div class="info__panel">
+        <p>Люстры по Москве и области привозим собранными и вешаем сами. В другие города отправляем в деревянном ящике, сборку показываем по видеосвязи.</p>
+        <p>Делаем лампу от трёх до шести недель: точный срок называем после эскиза.</p>
+      </div>
+    </div>
+    <div role="tabpanel" aria-labelledby="info-tab-payment" data-panel="payment" hidden>
+      <div class="info__panel">
+        <p>Половину стоимости вносите после того, как утвердили эскиз, а остаток перед доставкой.</p>
+        <p>Платите по счёту или картой по ссылке от мастерской. На сайте оплата не принимается.</p>
+      </div>
+    </div>
+    <div role="tabpanel" aria-labelledby="info-tab-returns" data-panel="returns" hidden>
+      <div class="info__panel">
+        <p>Лампу из каталога можно вернуть в течение 7 дней после доставки, если стекло цело и сохранён ящик.</p>
+        <p>Лампы, собранные по вашим размерам и цвету, не возвращаются: их делают под конкретный потолок.</p>
+      </div>
+    </div>
+    <div role="tabpanel" aria-labelledby="info-tab-warranty" data-panel="warranty" hidden>
+      <div class="info__panel">
+        <p>На каркас и электрику даём два года гарантии. Если шар разбился в дороге, выдуем новый того же оттенка.</p>
+        <p>Патроны под обычные лампочки E14, тёплый свет 2700 K подбираем вместе с заказом.</p>
+      </div>
+    </div>
+    <p class="info__demo">Условия демонстрационные: магазин grape придуман для портфолио.</p>
+  </dialog>
+
+  <!-- Вежливая live-область страницы; у окон быстрого просмотра и корзины свои: пока окно открыто, страница скрыта от скринридера -->
+  <p class="visually-hidden" data-announcer aria-live="polite"></p>
+
+</body>
+</html>
