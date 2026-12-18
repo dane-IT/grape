@@ -25,8 +25,8 @@
     document.documentElement.classList.add('js-motion');
     addEventListener('load', () => document.documentElement.hasAttribute('data-motion') || document.documentElement.classList.remove('js-motion'));
   </script>
-  <script type="module" crossorigin src="./assets/index-ypIhdutA.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BFUqBBIj.css">
+  <script type="module" crossorigin src="./assets/index-BTZ_4xu8.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dwdiwa5n.css">
 </head>
 <body>
   <svg class="icons" aria-hidden="true" focusable="false">
@@ -42,28 +42,28 @@
   <a class="skip-link" href="#catalog">К каталогу</a>
 
   <header class="site-header" data-header>
-    <a class="logo" href="#top" aria-label="GRAPE, наверх">GRAPE</a>
+    <a class="logo" href="#top" aria-label="GRAPE, наверх"><span data-roll>GRAPE</span></a>
     <!-- Одно дерево ссылок на всех ширинах: на узких экранах панель становится popover (атрибут ставит header.js) -->
     <nav class="site-nav" aria-label="Разделы">
       <button class="menu-button" type="button" popovertarget="site-menu" aria-controls="site-menu" data-menu-open aria-label="Меню">
-        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        <span data-roll><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></span>
       </button>
       <div class="site-nav__panel" id="site-menu" popover="auto">
         <button class="icon-button site-nav__close" type="button" popovertarget="site-menu" popovertargetaction="hide" data-menu-close aria-label="Закрыть меню">
           <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
         </button>
         <ul>
-          <li><a href="#about">О нас</a></li>
-          <li><a href="#catalog">Каталог</a></li>
+          <li><a href="#about"><span data-roll>О нас</span></a></li>
+          <li><a href="#catalog"><span data-roll>Каталог</span></a></li>
         </ul>
         <ul>
-          <li><a href="#projects">Проекты</a></li>
-          <li><a href="#contact">Контакты</a></li>
+          <li><a href="#projects"><span data-roll>Проекты</span></a></li>
+          <li><a href="#contact"><span data-roll>Контакты</span></a></li>
         </ul>
       </div>
     </nav>
     <button class="cart-button" type="button" data-cart-open>
-      Корзина <span class="cart-button__count" data-cart-count>0</span>
+      <span data-roll>Корзина</span> <span class="cart-button__count" data-cart-count>0</span>
     </button>
   </header>
 
@@ -79,10 +79,10 @@
           <img class="lamp__cluster" src="./img/hero/lamp.webp" srcset="img/hero/lamp-800.webp 456w, img/hero/lamp.webp 911w" sizes="(min-width: 720px) 45vh, 40vw" width="911" height="1600" alt="Люстра grape: гроздь сливовых рифлёных шаров на чёрном стержне" fetchpriority="high">
         </div>
         <ul class="callouts" aria-label="Разделы каталога">
-          <li><button class="callout callout--tl" type="button" data-callout="floor"><span>Торшеры</span><svg class="callout__line" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1h64"/></svg></button></li>
-          <li><button class="callout callout--bl" type="button" data-callout="table"><span>Настольные</span><svg class="callout__line" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1h64"/></svg></button></li>
-          <li><button class="callout callout--tr" type="button" data-callout="pendant"><svg class="callout__line" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true"><path d="M64 1H0"/></svg><span>Подвесные</span></button></li>
-          <li><button class="callout callout--br" type="button" data-callout="details"><svg class="callout__line" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true"><path d="M64 1H0"/></svg><span>Детали</span></button></li>
+          <li><button class="callout callout--tl" type="button" data-callout="floor"><span data-roll>Торшеры</span><svg class="callout__line" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1h64"/></svg></button></li>
+          <li><button class="callout callout--bl" type="button" data-callout="table"><span data-roll>Настольные</span><svg class="callout__line" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1h64"/></svg></button></li>
+          <li><button class="callout callout--tr" type="button" data-callout="pendant"><svg class="callout__line" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true"><path d="M64 1H0"/></svg><span data-roll>Подвесные</span></button></li>
+          <li><button class="callout callout--br" type="button" data-callout="details"><svg class="callout__line" viewBox="0 0 64 2" preserveAspectRatio="none" aria-hidden="true"><path d="M64 1H0"/></svg><span data-roll>Детали</span></button></li>
         </ul>
       </div>
 
@@ -90,14 +90,14 @@
 
       <div class="mini-carousel" data-hero-carousel role="group" aria-roledescription="карусель" aria-label="Модели">
         <div class="mini-carousel__row">
-          <button class="icon-button" type="button" data-prev aria-label="Предыдущая модель"><svg class="icon"><use href="#i-arrow-left"/></svg></button>
+          <button class="icon-button" type="button" data-prev aria-label="Предыдущая модель"><span data-roll><svg class="icon"><use href="#i-arrow-left"/></svg></span></button>
           <button class="mini-carousel__item" type="button" data-quick="merlot" aria-label="Открыть Merlot">
             <img src="./img/products/merlot-480.webp" width="480" height="600" alt="Подвесная люстра Merlot: гроздь сливовых рифлёных шаров на чёрном стержне">
           </button>
-          <button class="icon-button" type="button" data-next aria-label="Следующая модель"><svg class="icon"><use href="#i-arrow-right"/></svg></button>
+          <button class="icon-button" type="button" data-next aria-label="Следующая модель"><span data-roll><svg class="icon"><use href="#i-arrow-right"/></svg></span></button>
         </div>
         <p class="mini-carousel__caption" aria-live="polite"><span data-carousel-name>Merlot</span> <span data-carousel-price>от 86&nbsp;000&nbsp;₽</span> <span class="visually-hidden" data-carousel-pos>1 из 10</span></p>
-        <a class="link-arrow" href="#catalog">Весь каталог <svg class="icon"><use href="#i-arrow-down-right"/></svg></a>
+        <a class="link-arrow" href="#catalog"><span data-roll>Весь каталог</span> <span data-roll><svg class="icon"><use href="#i-arrow-down-right"/></svg></span></a>
       </div>
     </section>
 
