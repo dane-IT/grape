@@ -25,8 +25,8 @@
     document.documentElement.classList.add('js-motion');
     addEventListener('load', () => document.documentElement.hasAttribute('data-motion') || document.documentElement.classList.remove('js-motion'));
   </script>
-  <script type="module" crossorigin src="./assets/index-pzoWHiHo.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DLZNjb-e.css">
+  <script type="module" crossorigin src="./assets/index-BPejEYa3.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-EAlFy6Tr.css">
 </head>
 <body>
   <svg class="icons" aria-hidden="true" focusable="false">
@@ -272,7 +272,7 @@
             <form class="subscribe__form" data-form="subscribe" novalidate>
               <label class="visually-hidden" for="subscribe-email">Почта</label>
               <input id="subscribe-email" name="email" type="email" autocomplete="email" placeholder="Ваша почта" required>
-              <button class="subscribe__submit" type="submit" aria-label="Подписаться"><svg class="icon"><use href="#i-arrow-right"/></svg></button>
+              <button class="button button--light button--icon" type="submit" aria-label="Подписаться"><svg class="icon"><use href="#i-arrow-right"/></svg></button>
               <p class="field__error" id="subscribe-email-error" data-error-for="email"></p>
               <p class="form__status" data-form-status role="status"></p>
             </form>
@@ -284,7 +284,7 @@
   </footer>
   <!-- Быстрый просмотр: заполняется из каталога при открытии -->
   <dialog class="quickview" data-quickview closedby="any" aria-labelledby="qv-title">
-    <button class="icon-button quickview__close" type="button" data-dialog-close aria-label="Закрыть">
+    <button class="button button--light button--icon quickview__close" type="button" data-dialog-close aria-label="Закрыть">
       <svg class="icon"><use href="#i-close"/></svg>
     </button>
     <div class="quickview__media">
@@ -303,12 +303,8 @@
         <legend data-qv-size-legend>Размер</legend>
       </fieldset>
       <div class="quickview__buy">
-        <div class="stepper" role="group" aria-label="Количество">
-          <button class="icon-button" type="button" data-qv-step="-1" aria-label="Меньше"><svg class="icon"><use href="#i-minus"/></svg></button>
-          <output class="stepper__value" data-qv-qty aria-live="polite">1</output>
-          <button class="icon-button" type="button" data-qv-step="1" aria-label="Больше"><svg class="icon"><use href="#i-plus"/></svg></button>
-        </div>
-        <button class="button button--solid" type="submit">В корзину</button>
+        <div class="add--wide" data-qv-add></div>
+        <button class="link-arrow quickview__cart" type="button" data-qv-cart>Открыть корзину <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
       </div>
     </form>
     <p class="visually-hidden" data-announcer aria-live="polite"></p>
@@ -331,7 +327,7 @@
       </div>
       <div class="cart__foot" data-cart-foot>
         <p class="cart__total">Итого <span data-cart-total></span></p>
-        <button class="button button--solid" type="button" data-checkout-open>Оформить заказ</button>
+        <button class="button" type="button" data-checkout-open>Оформить заказ</button>
       </div>
     </div>
 
@@ -358,7 +354,7 @@
         <p class="field__error" id="checkout-delivery-error" data-error-for="delivery"></p>
       </fieldset>
       <p class="cart__total">Итого <span data-cart-total></span></p>
-      <button class="button button--solid" type="submit">Подтвердить заказ</button>
+      <button class="button" type="submit">Подтвердить заказ</button>
       <p class="form__status" data-form-status role="status"></p>
     </form>
     <p class="visually-hidden" data-announcer aria-live="polite"></p>
